@@ -9,4 +9,4 @@
 
 
 
-Putting something here in just a moment 
+  [𝘈𝘛𝘈](https://alter-ego.atabook.𝘰𝘳𝘨)
