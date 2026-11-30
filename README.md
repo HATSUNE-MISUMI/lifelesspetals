@@ -9,4 +9,4 @@
 
 
 
-  [𝘈𝘛𝘈](https://alter-ego.atabook.𝘰𝘳𝘨)
+  [𝓐𝘛𝘈](https://alter-ego.atabook.𝘰𝘳𝘨)  ✦ [𝓓𝘌𝘊𝘖𝘙𝘈𝘛𝘌 𝘔𝘠 𝘛𝘙𝘌𝘌](https://decomytree.net/t/gqnw5e)
